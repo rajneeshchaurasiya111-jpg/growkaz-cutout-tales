@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Halloween Soundboard · Boîte à sons d'Halloween</title>
+  <meta name="description" content="Free Halloween soundboard: 260+ screams, ghosts, witches, werewolves and creaking doors, plus spooky ambiences to mix. Haunt mode plays random scares by itself. Works offline, in English and French, no sign-up.">
+  <meta name="theme-color" content="#0c0a11">
+  <link rel="canonical" href="https://mayerwin.github.io/halloween-soundboard/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Halloween Soundboard">
+  <meta property="og:url" content="https://mayerwin.github.io/halloween-soundboard/">
+  <meta property="og:title" content="🎃 Halloween Soundboard · Boîte à sons d'Halloween">
+  <meta property="og:description" content="260+ screams, ghosts, witches and spooky ambiences, with a haunt mode. Free, offline, English and French. · Plus de 260 cris, fantômes, sorcières et ambiances qui font peur, avec un mode hanté. Gratuit, hors ligne, en français et en anglais.">
+  <meta property="og:image" content="https://mayerwin.github.io/halloween-soundboard/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Halloween Soundboard / Boîte à sons d'Halloween: a pumpkin, a full moon and bats over the title">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="🎃 Halloween Soundboard · Boîte à sons d'Halloween">
+  <meta name="twitter:description" content="Screams, ghosts, witches and spooky ambiences, haunt mode, offline app. Free. · Cris, fantômes et ambiances qui font peur, mode hanté, appli hors ligne. Gratuit.">
+  <meta name="twitter:image" content="https://mayerwin.github.io/halloween-soundboard/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <style>:root { --bg:#0c0a11; --fg:#f1e8d6; --panel:#16111e; --toast:#231a2e; --title:#ffe9c7; --tip:#ffd6a8; --link:#ff9a4d; --accent:#ff7518; --accent-hi:#ff9a4d; --on-accent:#1a0f00; }</style>
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <main id="app">
+    <div class="loading"><span class="emoji">🎃</span><p data-i18n="loading">Summoning the sounds…</p></div>
+  </main>
+  <noscript><p class="nojs">This soundboard needs JavaScript. / Cette boîte à sons a besoin de JavaScript.</p></noscript>
+  <footer>
+    <p><button type="button" class="install" id="install" hidden data-i18n="install">📲 Install the app</button></p>
+    <p class="tip" data-i18n="tip">🔊 Tip: pair your phone with a Bluetooth speaker, hide it in a bush, and tap away (or turn on haunt mode and walk away).</p>
+    <p><span data-i18n="sounds_by">Sounds by their creators on Freesound, Orange Free Sounds, halloweensoundboard.com, Mixkit and the BBC Sound Effects archive, used under their licenses. We claim no rights over them.</span>
+      <button type="button" class="linkish" id="credits-open" data-i18n="full_credits">Full credits</button></p>
+    <p><span data-i18n="fonts">Fonts: Pirata One and Bricolage Grotesque (SIL OFL). Icons: Material Design Icons (Apache 2.0). Code: MIT.</span>
+      <a href="https://github.com/mayerwin/halloween-soundboard" data-i18n="source">Source on GitHub</a></p>
+    <p class="sibling"><a href="https://mayerwin.github.io/christmas-soundboard/" data-i18n="sibling">🎄 Its sister for December: the Christmas Soundboard</a></p>
+    <p class="small" data-i18n="privacy">Nothing you do here leaves your browser: favourites, hidden sounds and presets are stored on this device only.</p>
+  </footer>
+  <dialog id="credits">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <h2 data-i18n="credits">Credits</h2>
+    <p data-i18n="credits_intro">Every sound below belongs to its author and is used under the license shown. Thank you! We claim no rights over these sounds. Some licenses (CC BY-NC) forbid commercial use.</p>
+    <div id="credits-list"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
